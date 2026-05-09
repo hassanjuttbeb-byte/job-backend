@@ -1,0 +1,11 @@
+venv/
+.venv/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+uploads/*
+!uploads/.gitkeep
+app/vectorstore/chroma_db/*
+!app/vectorstore/chroma_db/.gitkeep
+app/database/app.db
